@@ -1,0 +1,21 @@
+meta {
+  name: login
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://127.0.0.1:8000/api/login
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  username: admin
+  password: 12345678
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

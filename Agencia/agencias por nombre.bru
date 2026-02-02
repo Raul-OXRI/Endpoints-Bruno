@@ -1,0 +1,20 @@
+meta {
+  name: agencias por nombre
+  type: http
+  seq: 7
+}
+
+get {
+  url: http://127.0.0.1:8000/api/agencia/search/central
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

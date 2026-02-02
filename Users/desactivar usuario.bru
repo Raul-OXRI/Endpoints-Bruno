@@ -1,0 +1,32 @@
+meta {
+  name: desactivar usuario
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://127.0.0.1:8000/api/user/desactivar/2
+  body: formUrlEncoded
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer {{token}}
+}
+
+body:multipart-form {
+  name: Raul
+  email: jose@gmail.com
+  password: 12345678
+  last_name: Merida
+  username: oxri
+  phone: 4444-8888
+  status: 1
+  rol: admin
+  cod_agencia: 1
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

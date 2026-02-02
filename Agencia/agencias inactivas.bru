@@ -1,0 +1,20 @@
+meta {
+  name: agencias inactivas
+  type: http
+  seq: 6
+}
+
+get {
+  url: http://127.0.0.1:8000/api/agencia/inactivos
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer {{token}}
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

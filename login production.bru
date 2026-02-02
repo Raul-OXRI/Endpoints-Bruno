@@ -1,0 +1,21 @@
+meta {
+  name: login production
+  type: http
+  seq: 5
+}
+
+post {
+  url: https://pruebatecnica-production-95e6.up.railway.app/api/login
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  username: admin
+  password: 12345678
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
